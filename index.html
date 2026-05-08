@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Dice Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="game-shell">
+    <section class="hero card">
+      <p class="eyebrow">Dice Game</p>
+      <h1>Roll to Win</h1>
+    </section>
+
+    <section class="board card">
+      <div class="board-header">
+        <h2>Player 1 vs Player 2</h2>
+        <h1 id="result"></h1>
+        <div class="round-badge">Round 01</div>
+      </div>
+
+      <div class="dice-grid">
+        <article class="player-card">
+          <p class="player-label">P1</p>
+          <div class="die player-one" aria-label="Die showing three">
+            <img src="./images/dice-1.png" alt="dice" id="player-1-die" />
+          </div>
+        </article>
+
+        <article class="versus-card" aria-hidden="true">
+          <p>VS</p>
+        </article>
+
+        <article class="player-card">
+          <p class="player-label">P2</p>
+          <div class="die player-two" aria-label="Die showing five">
+            <img src="./images/dice-1.png" alt="dice" id="player-2-die" />
+          </div>
+        </article>
+      </div>
+
+      <div class="ahead">
+        <p id="score1">0</p>
+        <p id="score2">0</p>
+      </div>
+
+      <div class="cta-row">
+        <button type="button">Roll Dice</button>
+        <button type="button" id="reset">Reset</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+
+</html>
